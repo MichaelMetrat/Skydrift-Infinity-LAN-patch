@@ -1,0 +1,7 @@
+SteamClient020
+SteamFriends017
+SteamMatchMaking009
+SteamNetworking006
+SteamUser020
+STEAMUSERSTATS_INTERFACE_VERSION011
+SteamUtils009
